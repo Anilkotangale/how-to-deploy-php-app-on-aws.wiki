@@ -1,7 +1,7 @@
 Welcome to the how-to-deploy-php-app-on-aws wiki!
 
 
-Step 1: Ensure that PHP and Apache are working on your server
+# Step 1: Ensure that PHP and Apache are working on your server
 
   sudo service apache2 status
   sudo apt update && sudo apt upgrade
@@ -10,7 +10,7 @@ Step 1: Ensure that PHP and Apache are working on your server
 
 ==============================================================
 
-Step 2: Locate the PHP configuration file
+# Step 2: Locate the PHP configuration file
 
 Determining the right PHP configuration file can be very confusing especially because the ‘php.ini’ file can be located on a different folder depending on the PHP version.
 
@@ -18,7 +18,7 @@ The correct php.ini file should be in the Apache directory (e.g. ‘/etc/php/7.1
 
 ==============================================================
 
-Step 3: Edit the Php Configuration file
+# Step 3: Edit the Php Configuration file
 
   sudo nano /etc/php/7.1/apache2/php.ini
 
@@ -32,7 +32,7 @@ Standard ‘php.ini’ settings file - Change the INI settings according to the 
 
   sudo service apache2 restart
   
-Step 4: Verify the php.ini settings
+# Step 4: Verify the php.ini settings
   
   Refreshing the info.php page should now show your updated settings. Remember to remove the info.php when you are done changing your PHP configuration.
   
@@ -40,8 +40,8 @@ Step 4: Verify the php.ini settings
 
 Important Notes - Common Issues during/after Wordpress Install
 
-MOST IMPORTANT
-PERMISSION - YOU SHOULD OWN THE FILE BEFORE YOU CAN EDIT - YOU SHOULD KNOW THE USERNAME OF THE OPERATING SYSTEM.
+# MOST IMPORTANT
+# PERMISSION - YOU SHOULD OWN THE FILE BEFORE YOU CAN EDIT - YOU SHOULD KNOW THE USERNAME OF THE OPERATING SYSTEM.
 
 =====================
 Issues: Website pages not visible, not able to edit the files/folder , permsission denied issue, .htaccess not able to rewrite from permalinks.
@@ -85,8 +85,8 @@ TO VERIFY ANY CONFIG ERRORS OR MISTAKE OR SYSNTAX ERRORS IN APACHE CONFIG FILE, 
 
 sudo service apache2 status  (Press Q to exit)
 
-# apachectl configtest
+apachectl configtest
 Syntax OK
 
-# apachectl -t
+apachectl -t
 Syntax OK
